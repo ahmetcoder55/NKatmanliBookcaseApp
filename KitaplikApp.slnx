@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="KitaplikApp.Business/KitaplikApp.Business.csproj" />
+  <Project Path="KitaplikApp.ConsoleUI/KitaplikApp.ConsoleUI.csproj" />
+  <Project Path="KitaplikApp.DataAccess/KitaplikApp.DataAccess.csproj" />
+  <Project Path="KitaplikApp.Entities/KitaplikApp.Entities.csproj" />
+</Solution>
